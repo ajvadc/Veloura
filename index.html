@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veloura Grill & Mandi | Real Taste of Arabia</title>
+    <meta name="description" content="Authentic Arabian Grills, Mandi and Charcoal dishes in Nilambur and Edakkara, Kerala. Best Mandi restaurant in Malabar.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Josefin+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Floating Particles Container -->
+    <div id="particle-container"></div>
+    <div id="star-container"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <div class="logo-svg" id="nav-logo"></div>
+            </div>
+            
+            <div class="desktop-menu">
+                <a href="#about">Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#offers">Offers</a>
+                <a href="#locations">Locations</a>
+                <a href="#footer">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="tel:08078100555" class="btn-outline-gold">📞 Call Now</a>
+                <button class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <button class="close-menu" id="close-menu">✕</button>
+        <div class="mobile-menu-content">
+            <div class="mobile-decor-top" id="mobile-decor"></div>
+            <a href="#about" class="mobile-link">Story</a>
+            <a href="#menu" class="mobile-link">Menu</a>
+            <a href="#offers" class="mobile-link">Offers</a>
+            <a href="#locations" class="mobile-link">Locations</a>
+            <a href="#footer" class="mobile-link">Contact</a>
+            <div class="mobile-socials">
+                <a href="https://wa.me/918078100555" target="_blank">WhatsApp</a>
+                <a href="#" target="_blank">Instagram</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <!-- Video Background -->
+        <div class="video-wrapper">
+            <video autoplay muted loop playsinline id="hero-video">
+                <source src="assets/videos/hero-chicken.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="smoke-wisp wisp-1"></div>
+            <div class="smoke-wisp wisp-2"></div>
+            <div class="smoke-wisp wisp-3"></div>
+            
+            <div class="hero-logo-container" id="hero-logo"></div>
+            
+            <div class="hero-taglines">
+                <p class="arabic-tagline">المذاق الأصيل للعرب</p>
+                <p class="english-tagline">Where Flames Meet the Stars</p>
+                <div class="gold-divider">
+                    <span class="line"></span><span class="diamond">◆</span><span class="line"></span>
+                </div>
+            </div>
+            
+            <div class="hero-ctas">
+                <a href="#menu" class="btn-gold">Explore Menu</a>
+                <a href="#locations" class="btn-outline-gold">Find Us</a>
+            </div>
+            
+            <div class="hero-locations">
+                NILAMBUR · EDAKKARA · KERALA
+            </div>
+        </div>
+        
+        <div class="hero-lantern" id="hero-lantern"></div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+        
+        <div class="section-divider" id="hero-divider"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section pattern-bg">
+        <div class="container grid-2-col">
+            <div class="about-text">
+                <span class="section-label">✦ OUR STORY</span>
+                <h2 class="section-title">Born in Nilambur,<br>Rooted in Arabia</h2>
+                <p class="about-body">
+                    "Veloura Grill & Mandi brings the soul of Arabian kitchens to the lush landscapes of Malabar. Every dish is a journey — slow-cooked mandhi rice, charcoal-kissed alfam, and grilled meats seasoned with the wisdom of centuries."
+                </p>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">4.3★</div>
+                        <div class="stat-label">1,161 REVIEWS<br>NILAMBUR</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">4.3★</div>
+                        <div class="stat-label">661 REVIEWS<br>EDAKKARA</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-visual">
+                <div class="mandala-container" id="mandala-visual"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section pattern-bg-alt">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">✦ FROM THE KITCHEN</span>
+                <h2 class="section-title">Our Signature Creations</h2>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Signature Mandi -->
+                <div class="menu-card">
+                    <div class="menu-badge">SIGNATURE</div>
+                    <div class="menu-category">✦ AUTHENTIC MANDI</div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Veloura Special Chicken Mandi</span>
+                            <span class="item-tag">★ Popular</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Mutton Ribs Mandi</span>
+                            <span class="item-tag">Weekend</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Beef Alfam Mandi</span>
+                            <span class="item-tag">Spicy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grills & BBQ -->
+                <div class="menu-card">
+                    <div class="menu-category">✦ CHARCOAL GRILLS</div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Peri Peri Alfam</span>
+                            <span class="item-tag spicy">🔥 Hot</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Honey Glazed Alfam</span>
+                            <span class="item-tag">Sweet</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Mixed Grill Platter</span>
+                            <span class="item-tag">For 4</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Starters & Sides -->
+                <div class="menu-card">
+                    <div class="menu-category">✦ KERALA X ARABIA</div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Hummus with Pita</span>
+                            <span class="item-tag">Classic</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Chicken Kondattam</span>
+                            <span class="item-tag spicy">Kerala</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Kunafa</span>
+                            <span class="item-tag">Dessert</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Offers Section -->
+    <section id="offers" class="offers-section pattern-bg">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-label">✦ LATEST FROM VELOURA</span>
+                <h2 class="section-title">Offers & Announcements</h2>
+            </div>
+            
+            <div class="offers-grid" id="offers-container">
+                <!-- Offers will be populated here via Firebase -->
+                <div class="empty-state">
+                    <div class="empty-lantern" id="empty-lantern"></div>
+                    <p>Loading the latest updates... ✦</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience-section pattern-bg-alt">
+        <div class="container">
+            <div class="experience-grid">
+                <div class="exp-card exp-card-1">
+                    <h3>🔥 Charcoal & Flame</h3>
+                </div>
+                <div class="exp-card exp-card-2">
+                    <h3>🕌 Majlis Atmosphere</h3>
+                </div>
+                <div class="exp-card exp-card-3">
+                    <h3>🌿 Kerala's Heart</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section id="locations" class="locations-section pattern-bg">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title">Two Homes, One Soul</h2>
+            </div>
+            
+            <div class="locations-grid">
+                <!-- Nilambur Branch -->
+                <div class="location-card">
+                    <div class="location-arch" id="arch-nilambur"></div>
+                    <div class="watermark">01</div>
+                    <div class="location-content">
+                        <div class="location-badge">NILAMBUR BRANCH</div>
+                        <h3 class="location-name">Veloura Grill & Mandi</h3>
+                        <div class="rating-row">★★★★★ <span>4.3 · 1,161 reviews</span></div>
+                        
+                        <div class="info-row">
+                            <span class="icon">📍</span>
+                            <span>Janathappadi, Opposite Little Flower School, Mysuru–Ooty Road, Nilambur 679329</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="icon">📞</span>
+                            <span>080781 00555</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="icon">🕒</span>
+                            <span>Opens 12:00 PM daily</span>
+                        </div>
+                        
+                        <div class="service-chips">
+                            <span>Dine-in</span><span>Takeaway</span><span>Delivery</span>
+                        </div>
+                        
+                        <a href="https://maps.app.goo.gl/bpLBfJVaF9cfRdSz5" target="_blank" class="btn-outline-gold mt-4">Open in Maps ↗</a>
+                    </div>
+                    <div class="card-lantern" id="lantern-nilambur"></div>
+                </div>
+
+                <!-- Edakkara Branch -->
+                <div class="location-card">
+                    <div class="location-arch" id="arch-edakkara"></div>
+                    <div class="watermark">02</div>
+                    <div class="location-content">
+                        <div class="location-badge">EDAKKARA BRANCH</div>
+                        <h3 class="location-name">Arabian Majlis</h3>
+                        <div class="rating-row">★★★★★ <span>4.3 · 661 reviews</span></div>
+                        
+                        <div class="info-row">
+                            <span class="icon">📍</span>
+                            <span>Near Bridge, Munda, Edakkara 679331</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="icon">📞</span>
+                            <span>080782 00999</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="icon">🕒</span>
+                            <span>Open until 12:00 AM</span>
+                        </div>
+                        
+                        <div class="service-chips">
+                            <span>Majlis Seating</span><span>Family Section</span><span>Parking</span>
+                        </div>
+                        
+                        <a href="https://maps.app.goo.gl/boLwc4gqU94FHxnU6" target="_blank" class="btn-outline-gold mt-4">Open in Maps ↗</a>
+                    </div>
+                    <div class="card-lantern" id="lantern-edakkara"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section pattern-bg-deep">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title">Voices from Our Table</h2>
+            </div>
+            
+            <div class="reviews-carousel">
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"One of the best Mandi spots in Malabar. The mutton ribs mandi is absolutely incredible, meat falls right off the bone. Authentic Arabian vibe!"</p>
+                    <div class="review-author">SAJID ALI</div>
+                </div>
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"The majlis seating at Edakkara branch makes you feel like you are in Dubai. Excellent service and the honey glazed alfam is a must-try."</p>
+                    <div class="review-author">FATHIMA N.</div>
+                </div>
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Perfect place for family gatherings. The smoky flavor of their charcoal grills is unmatched in Nilambur. Highly recommend!"</p>
+                    <div class="review-author">GEORGE K.</div>
+                </div>
+            </div>
+            <div class="carousel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+        <div class="footer-container">
+            <div class="footer-logo" id="footer-logo"></div>
+            <div class="footer-arabic">مزوله غريل ومندي</div>
+            <div class="footer-tagline">Real Taste of Arabia · Nilambur & Edakkara</div>
+            
+            <div class="gold-divider">
+                <span class="line"></span><span class="diamond">◆</span><span class="line"></span>
+            </div>
+            
+            <div class="footer-nav">
+                <a href="#about">Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#offers">Offers</a>
+                <a href="#locations">Locations</a>
+                <a href="admin.html" class="admin-link">Admin Login</a>
+            </div>
+            
+            <div class="footer-calls">
+                <a href="tel:08078100555" class="call-btn">📞 Nilambur: 080781 00555</a>
+                <a href="tel:08078200999" class="call-btn">📞 Edakkara: 080782 00999</a>
+            </div>
+            
+            <a href="https://wa.me/918078100555" target="_blank" class="footer-whatsapp">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 3.825 0 6.937 3.112 6.937 6.937 0 3.825-3.112 6.937-6.937 6.937z"/>
+                </svg>
+                Chat with us
+            </a>
+            
+            <div class="footer-lantern" id="footer-lantern"></div>
+            
+            <div class="copyright">
+                © 2025 Veloura Grill & Mandi. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Elements -->
+    <a href="https://wa.me/918078100555" target="_blank" class="floating-whatsapp">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 3.825 0 6.937 3.112 6.937 6.937 0 3.825-3.112 6.937-6.937 6.937z"/>
+        </svg>
+    </a>
+    
+    <button class="scroll-to-top" id="scroll-top">↑</button>
+
+    <!-- Scripts -->
+    <script type="module" src="js/firebase-config.js"></script>
+    <script src="assets/svg/brand.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

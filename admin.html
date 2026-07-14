@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Veloura Grill & Mandi</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Josefin+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css"> <!-- Base styles -->
+    <link rel="stylesheet" href="css/admin.css"> <!-- Admin specific styles -->
+</head>
+<body>
+
+    <!-- Login Section -->
+    <section id="login-section" class="login-container pattern-bg">
+        <div class="login-card">
+            <h1 class="login-logo">Veloura Admin</h1>
+            <p class="login-sub">Sign in to manage your website</p>
+            
+            <form id="login-form">
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required autocomplete="email">
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="password" required autocomplete="current-password">
+                        <button type="button" id="toggle-password" class="eye-btn">👁</button>
+                    </div>
+                </div>
+                
+                <div id="login-error" class="error-msg"></div>
+                
+                <button type="submit" class="btn-gold login-btn" id="login-btn">
+                    <span class="btn-text">Sign In</span>
+                    <span class="spinner" style="display:none;">⏳</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Admin Dashboard (Hidden initially) -->
+    <div id="dashboard-wrapper" class="dashboard-wrapper" style="display: none;">
+        
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Veloura</h2>
+                <span>Admin</span>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <button class="nav-tab active" data-target="tab-dashboard">🏠 Dashboard</button>
+                <button class="nav-tab" data-target="tab-new-post">✏️ New Post</button>
+                <button class="nav-tab" data-target="tab-manage-posts">📋 Manage Posts</button>
+                <button class="nav-tab" data-target="tab-menu">🍽️ Menu Manager</button>
+                <button class="nav-tab" data-target="tab-settings">⚙️ Settings</button>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <button id="logout-btn" class="logout-btn">🚪 Logout</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <!-- Dashboard Home -->
+            <section id="tab-dashboard" class="tab-content active">
+                <header class="page-header">
+                    <h2>Welcome back, Admin</h2>
+                    <p>Here's what's happening today.</p>
+                </header>
+                
+                <div class="stats-grid">
+                    <div class="admin-stat-card">
+                        <div class="icon">📝</div>
+                        <div class="stat-info">
+                            <h3>Total Posts</h3>
+                            <span id="stat-total-posts">--</span>
+                        </div>
+                    </div>
+                    <div class="admin-stat-card">
+                        <div class="icon">🟢</div>
+                        <div class="stat-info">
+                            <h3>Active Offers</h3>
+                            <span id="stat-active-offers">--</span>
+                        </div>
+                    </div>
+                    <div class="admin-stat-card">
+                        <div class="icon">🏪</div>
+                        <div class="stat-info">
+                            <h3>Menu Items</h3>
+                            <span id="stat-menu-items">--</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="recent-section mt-4">
+                    <h3>Recent Posts</h3>
+                    <div class="table-container">
+                        <table class="admin-table" id="recent-posts-table">
+                            <thead>
+                                <tr>
+                                    <th>Title</th>
+                                    <th>Category</th>
+                                    <th>Status</th>
+                                    <th>Date</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Populated by JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- New Post -->
+            <section id="tab-new-post" class="tab-content">
+                <header class="page-header">
+                    <h2>Create New Post</h2>
+                </header>
+                
+                <div class="split-layout">
+                    <!-- Form -->
+                    <div class="form-container">
+                        <form id="new-post-form">
+                            <div class="input-group">
+                                <label>Title</label>
+                                <input type="text" id="post-title" required>
+                            </div>
+                            
+                            <div class="input-group">
+                                <label>Description</label>
+                                <textarea id="post-desc" rows="3" required></textarea>
+                            </div>
+                            
+                            <div class="row-group">
+                                <div class="input-group">
+                                    <label>Category</label>
+                                    <select id="post-category">
+                                        <option value="Offer">Offer</option>
+                                        <option value="New Dish">New Dish</option>
+                                        <option value="Event">Event</option>
+                                        <option value="Announcement">Announcement</option>
+                                    </select>
+                                </div>
+                                <div class="input-group">
+                                    <label>Branch</label>
+                                    <select id="post-branch">
+                                        <option value="Both">Both Branches</option>
+                                        <option value="Nilambur">Nilambur</option>
+                                        <option value="Edakkara">Edakkara</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="input-group">
+                                <label>Image (Upload)</label>
+                                <div class="file-drop-area" id="file-drop-area">
+                                    <span>Drag & drop or Click to upload</span>
+                                    <input type="file" id="post-image" accept="image/*">
+                                </div>
+                                <div id="file-name" class="file-name"></div>
+                            </div>
+                            
+                            <div class="row-group">
+                                <div class="input-group">
+                                    <label>Schedule Post (Optional)</label>
+                                    <input type="datetime-local" id="post-schedule">
+                                    <small style="color:var(--gold-dim); font-size:0.8rem;">Leave blank to publish immediately</small>
+                                </div>
+                                <div class="toggle-group" style="align-items:center; display:flex; gap:0.5rem; margin-top:1.5rem;">
+                                    <label class="switch">
+                                        <input type="checkbox" id="post-publish" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                    <span>Active (Visible)</span>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn-gold w-100 mt-2" id="submit-post-btn">Publish Post</button>
+                        </form>
+                    </div>
+                    
+                    <!-- Live Preview -->
+                    <div class="preview-container">
+                        <h3>Live Preview</h3>
+                        <div class="offer-card preview-card">
+                            <div class="offer-img">
+                                <img src="https://via.placeholder.com/400x300?text=Preview+Image" id="preview-img" alt="Preview" style="width:100%; height:100%; object-fit:contain; background-color:#060D1F;">
+                                <div class="offer-badges">
+                                    <span class="offer-badge bg-gold" id="preview-category">OFFER</span>
+                                    <span class="offer-badge bg-cyan" id="preview-branch">BOTH</span>
+                                </div>
+                            </div>
+                            <div class="offer-body" style="background:var(--bg-main);">
+                                <h3 class="offer-title font-display" id="preview-title">Post Title</h3>
+                                <p class="offer-desc" id="preview-desc">Post description will appear here...</p>
+                                <span class="offer-date">Just now</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Manage Posts -->
+            <section id="tab-manage-posts" class="tab-content">
+                <header class="page-header">
+                    <h2>Manage Posts</h2>
+                </header>
+                
+                <div class="table-container">
+                    <table class="admin-table" id="manage-posts-table">
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Title</th>
+                                <th>Category</th>
+                                <th>Status / Schedule</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Menu Manager -->
+            <section id="tab-menu" class="tab-content">
+                <header class="page-header">
+                    <h2>Menu Manager</h2>
+                    <p>Coming soon. Currently read-only from HTML.</p>
+                </header>
+            </section>
+
+            <!-- Settings -->
+            <section id="tab-settings" class="tab-content">
+                <header class="page-header">
+                    <h2>General Settings</h2>
+                </header>
+                
+                <div class="form-container" style="max-width: 600px;">
+                    <form id="settings-form">
+                        <h3>Contact Info</h3>
+                        <div class="input-group">
+                            <label>WhatsApp Number (with country code)</label>
+                            <input type="text" id="set-wa" value="918078100555">
+                        </div>
+                        
+                        <h3 class="mt-4">Nilambur Branch</h3>
+                        <div class="row-group">
+                            <div class="input-group">
+                                <label>Phone</label>
+                                <input type="text" id="set-nil-phone" value="080781 00555">
+                            </div>
+                            <div class="input-group">
+                                <label>Timings</label>
+                                <input type="text" id="set-nil-time" value="Opens 12:00 PM daily">
+                            </div>
+                        </div>
+                        
+                        <h3 class="mt-4">Edakkara Branch</h3>
+                        <div class="row-group">
+                            <div class="input-group">
+                                <label>Phone</label>
+                                <input type="text" id="set-eda-phone" value="080782 00999">
+                            </div>
+                            <div class="input-group">
+                                <label>Timings</label>
+                                <input type="text" id="set-eda-time" value="Open until 12:00 AM">
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn-outline-gold mt-4">Save Settings</button>
+                    </form>
+                </div>
+            </section>
+
+        </main>
+        
+        <!-- Mobile Tab Bar -->
+        <nav class="mobile-bottom-nav">
+            <button class="mobile-tab active" data-target="tab-dashboard">🏠<br>Home</button>
+            <button class="mobile-tab" data-target="tab-new-post">✏️<br>New</button>
+            <button class="mobile-tab" data-target="tab-manage-posts">📋<br>Posts</button>
+            <button class="mobile-tab" data-target="tab-settings">⚙️<br>Set</button>
+        </nav>
+    </div>
+
+    <!-- Firebase Modular Setup -->
+    <script type="module" src="js/admin.js"></script>
+</body>
+</html>
